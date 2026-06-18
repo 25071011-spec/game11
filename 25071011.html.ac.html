@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Super Car World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.language{
+    text-align:center;
+    margin:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:5px;
+    border:none;
+    background:#e60000;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.brand{
+    margin:30px 0;
+}
+
+.brand h2{
+    background:#222;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+}
+
+.cars{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:15px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 id="title">THẾ GIỚI SIÊU XE</h1>
+    <p id="subtitle">Khám phá những siêu xe nổi tiếng nhất thế giới</p>
+</header>
+
+<div class="language">
+    <button onclick="setVN()">Tiếng Việt</button>
+    <button onclick="setKR()">한국어</button>
+</div>
+
+<div class="container">
+
+    <!-- Ferrari -->
+    <div class="brand">
+        <h2>Ferrari</h2>
+
+        <div class="cars">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="">
+                <div class="card-content">
+                    <h3>Ferrari SF90 Stradale</h3>
+                    <p class="desc">
+                        Siêu xe hybrid mạnh mẽ với hơn 1000 mã lực.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800" alt="">
+                <div class="card-content">
+                    <h3>Ferrari 296 GTB</h3>
+                    <p class="desc">
+                        Động cơ V6 Hybrid hiệu suất cao.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lamborghini -->
+    <div class="brand">
+        <h2>Lamborghini</h2>
+
+        <div class="cars">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800" alt="">
+                <div class="card-content">
+                    <h3>Lamborghini Revuelto</h3>
+                    <p class="desc">
+                        Mẫu flagship V12 Hybrid mới nhất.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800" alt="">
+                <div class="card-content">
+                    <h3>Lamborghini Huracan STO</h3>
+                    <p class="desc">
+                        Thiết kế lấy cảm hứng từ xe đua GT.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bugatti -->
+    <div class="brand">
+        <h2>Bugatti</h2>
+
+        <div class="cars">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=800" alt="">
+                <div class="card-content">
+                    <h3>Bugatti Chiron</h3>
+                    <p class="desc">
+                        Một trong những chiếc xe nhanh nhất thế giới.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=800" alt="">
+                <div class="card-content">
+                    <h3>Bugatti Tourbillon</h3>
+                    <p class="desc">
+                        Siêu phẩm kế nhiệm Chiron.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- McLaren -->
+    <div class="brand">
+        <h2>McLaren</h2>
+
+        <div class="cars">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800" alt="">
+                <div class="card-content">
+                    <h3>McLaren 750S</h3>
+                    <p class="desc">
+                        Siêu xe hiệu suất cao thế hệ mới.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=800" alt="">
+                <div class="card-content">
+                    <h3>McLaren P1</h3>
+                    <p class="desc">
+                        Huyền thoại Hypercar Hybrid.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Super Car World
+</footer>
+
+<script>
+function setKR(){
+    document.getElementById("title").innerText =
+    "세계 슈퍼카";
+
+    document.getElementById("subtitle").innerText =
+    "세계 최고의 슈퍼카를 만나보세요";
+
+    const text = document.querySelectorAll(".desc");
+
+    text[0].innerText =
+    "1000마력 이상의 하이브리드 슈퍼카";
+
+    text[1].innerText =
+    "고성능 V6 하이브리드 엔진";
+
+    text[2].innerText =
+    "최신 V12 하이브리드 플래그십 모델";
+
+    text[3].innerText =
+    "GT 레이싱카에서 영감을 받은 디자인";
+
+    text[4].innerText =
+    "세계에서 가장 빠른 자동차 중 하나";
+
+    text[5].innerText =
+    "시론의 후속 하이퍼카";
+
+    text[6].innerText =
+    "차세대 고성능 슈퍼카";
+
+    text[7].innerText =
+    "전설적인 하이브리드 하이퍼카";
+}
+
+function setVN(){
+    location.reload();
+}
+</script>
+
+</body>
+</html>
+Các hãng đã có
+Ferrari
+Lamborghini
+Bugatti
+McLaren Automotive
+
+Bạn có thể mở rộng thêm:
+
+Porsche
+Koenigsegg
+Pagani
+Aston Martin
+Mercedes-Benz
+BMW
+
+Nếu muốn chuyên nghiệp hơn, tôi có thể tạo phiên bản đầy đủ với:
+
+Khoảng 50–100 mẫu siêu xe.
+Chuyển ngôn ngữ không cần tải lại trang.
+Thanh tìm kiếm theo hãng xe.
+So sánh thông số (công suất, tốc độ tối đa, giá bán).
+Chế độ tối (Dark Mode).
+Giao diện hiện đại như trang triển lãm xe quốc tế.
